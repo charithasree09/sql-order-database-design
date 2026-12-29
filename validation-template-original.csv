@@ -1,4 +1,5 @@
 test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,,,,
-T02,Missing or empty input,,,,
-T03,Constraint violation,,,,
+T01,Normal input,Valid order should be accepted,O999 inserted successfully,PASS,Screenshot of successful order
+T02,Missing or empty input,NULL quantity should be rejected,NOT NULL constraint error,PASS,Screenshot of NULL error
+T03,Constraint violation,Negative quantity should be rejected,CHECK constraint error: quantity > 0,PASS,Screenshot of negative quantity error
+T04,Invalid status,Invalid status should be rejected,CHECK constraint error: invalid status,PASS,Screenshot of invalid status error
