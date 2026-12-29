@@ -1,5 +1,21 @@
-SQLite validation evidence
-T01: Accepted; customers=8, products=8, orders=24
-T02: Accepted empty dataset; orders=0
-T03: Rejected by CHECK constraint (CHECK constraint failed: quantity > 0)
-All tests executed against the DDL in schema.sql.
+SQL Database Development Internship
+Task: Database Schema Design and Validation
+
+T01 – Normal Input
+Result: PASS
+A valid order was inserted successfully.
+
+T02 – Missing Value
+Result: PASS
+The database rejected NULL quantity due to the NOT NULL constraint.
+
+T03 – Constraint Violation
+Result: PASS
+The database rejected negative quantity due to the CHECK constraint.
+
+T04 – Invalid Status
+Result: PASS
+The database rejected an invalid order status due to the CHECK constraint.
+
+Database: SQLite
+Tables: customers, products, orders
