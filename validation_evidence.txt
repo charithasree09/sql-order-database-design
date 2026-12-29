@@ -1,0 +1,5 @@
+SQLite validation evidence
+T01: Accepted; customers=8, products=8, orders=24
+T02: Accepted empty dataset; orders=0
+T03: Rejected by CHECK constraint (CHECK constraint failed: quantity > 0)
+All tests executed against the DDL in schema.sql.
