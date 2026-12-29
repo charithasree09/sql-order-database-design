@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"24 orders, 8 customers, 8 products accepted","Accepted; customers=8, products=8, orders=24",PASS,SQLite execution; row counts verified
+T02,Missing or empty input,Empty dataset loads with 0 orders and no fabricated rows,Accepted empty dataset; orders=0,PASS,SQLite execution; COUNT(*) returned 0
+T03,Constraint violation,Negative quantity rejected by CHECK(quantity > 0),Rejected by CHECK constraint (CHECK constraint failed: quantity > 0),PASS,SQLite IntegrityError; insert rejected
